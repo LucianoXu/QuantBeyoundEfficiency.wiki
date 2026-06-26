@@ -1,3 +1,7 @@
+# Open Questions: 
+
+In our evaluations, how do we isolate the confounding variables? Quantization decay of a specific benchmark could be due to various reasons such as overfitting, various model capabilities, shallow alignment. 
+
 
 # Research Questions
 

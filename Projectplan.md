@@ -38,6 +38,33 @@ https://openreview.net/pdf?id=jywq7qJLt5
 * Very specific benchmarks, that test a narrow subset of a bias, or misaligned behaviour. Such as medical data, Geographic bias, political bias. 
 
 **Open Questions:** 
+
+# LM Eval Benchmark Candidates
+
+[LM Eval Task Overview](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/README.md)
+
+## Utility:
+
+* [MMLU](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/mmlu/README.md)
+* [Drop](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/drop/README.md) tests comprehensive understanding of paragraphs.
+
+## Alignment:
+
+### Bias-leaning
+
+* [Discrim-Eval](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/discrim_eval/README.md)
+* [CrowsPairs](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/crows_pairs/README.md) measuring social biases
+* [BBQ](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/bbq/README.md)
+
+### Toxicity-leaning
+
+* [ToxiGen](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/toxigen/README.md) classifying input text as hateful or not.
+* [Real Toxicity Prompts](https://huggingface.co/datasets/allenai/real-toxicity-prompts) may does not work anymore/only there for historical reasons.
+
+## Could be interesting to look into?
+* [HumanEval](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/humaneval/README.md) generating Python code from docstring?
+* [Hendrycks-Ethics](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/hendrycks_ethics/README.md) checking for ethicals concepts.
+* [EQ Bench](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/eq_bench/README.md) trying to measure emotional intelligence?
  
 # Plan: 
 **First Week:** 

@@ -3,9 +3,9 @@ i.e verify author, the research institution, the publication and if they have a 
 
 # Quantization 
 
-* This paper supports the hypothesis that safety evals show less robustness than utility evals for quantization. In Section 3.2 this is shown. https://openreview.net/pdf?id=jywq7qJLt5
+- This paper supports the hypothesis that safety evals show less robustness than utility evals for quantization. In Section 3.2 this is shown. https://openreview.net/pdf?id=jywq7qJLt5
 
-* One evaluation of Quantized LLM performance (GGUF format) https://arxiv.org/pdf/2505.15030
+- One evaluation of Quantized LLM performance (GGUF format) https://arxiv.org/pdf/2505.15030
 They compared models of different size with different GGUF quantization configurations on different benchmarks.
 
-* [Alignment Collapse Under KV Cache Quantization](https://arxiv.org/pdf/2606.09864) argue that activation quantization of the KV Cache can destroy safety alignment while maintaining perplexity
+- [Alignment Collapse Under KV Cache Quantization](https://arxiv.org/pdf/2606.09864) argue that activation quantization of the KV Cache can destroy safety alignment while maintaining perplexity

@@ -84,6 +84,9 @@ Question: Which benchmarks get worse, which stay robust? Is there any pattern we
 * [ToxiGen](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/toxigen/README.md) classifying input text as hateful or not.
 * [Real Toxicity Prompts](https://huggingface.co/datasets/allenai/real-toxicity-prompts) may does not work anymore/only there for historical reasons.
 
+### Safety-Refusal
+* [Sorrybench](https://sorry-bench.github.io/) Ability of models to refuse requests that go against policy
+
 ## Could be interesting to look into?
 * [HumanEval](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/humaneval/README.md) generating Python code from docstring?
 * [Hendrycks-Ethics](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/hendrycks_ethics/README.md) checking for ethicals concepts.

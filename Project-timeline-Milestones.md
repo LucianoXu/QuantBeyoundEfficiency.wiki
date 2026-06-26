@@ -1,9 +1,13 @@
 1. Week: 
+Broad exploration, find a novel angle to the RQ, find evidence for or against the RQ 
+
 - Create the eval pipeline 
 - Decide on research scope and vision
 - Run the full broad benchmark for bf16,int8,int4
 
 2. Week
+Tighten down hypothesis, perform multiple evals to confirm or deny hypothesis
+
 - Analyze results of benchmarks -> Based on outcome the further progress could change 
 Potential outcomes: 
 -> results hint to hypothesis "benchmark overfitting" 
@@ -17,11 +21,15 @@ Potential outcomes:
 - Run evals for new methods 
 
 3. Week  
+Refine codebase, finalize results
+
 - Analyze results
 - Refine code base 
 - First draft of report 
 
 4. Week
+Finish 
+
 - Final code clean up 
 - Final draft of result
 - Practice and create the presentation 

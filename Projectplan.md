@@ -23,10 +23,11 @@ H2: Alignment tasks are inherently more instable capabilities than pure utility 
 
 => Idea for mechanistic experiment: Are features associated with utility more robust to noise than features associated with alignment?  
 
-**RQ4:** Does the gap between utility benchmarks and alignment benchmarks increase with lower quantization levels? 
+**RQ4:** If a gap between utility benchmarks and alignment benchmarks exists, does it increase with lower quantization levels? 
 
 
-If we do not find a utility <-> alignment gap: 
+
+
  
 Question: Which benchmarks get worse, which stay robust? Is there any pattern we can find? 
 

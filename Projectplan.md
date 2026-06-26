@@ -27,9 +27,6 @@ H2: Alignment tasks are inherently more instable capabilities than pure utility 
 
 
 
- 
-Question: Which benchmarks get worse, which stay robust? Is there any pattern we can find? 
-
 # Experiments: 
 
 Experiment 1: Smoke test

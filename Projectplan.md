@@ -12,7 +12,6 @@ If such a gap exists, this would support the current belief that many model prov
 To answer the research question 2 we can also perform benchmarks with int4 to observe if the gap between the standard inference and unexplored benchmark increases. The hypothesis being that model are more likely to be finetuned on common performance benchmarks. If that was the case, then we could notice a gap increase between int4 and int8 compared to int8 and bf16. Maybe the "memorized" performance benchmark knowledge would be more stable to the higher degradation than other benchmarks. 
 
 # Hypothesis: 
-If we confirm the utility <-> alignment gap with benchmarks: 
 
 Question: Why does this gap between utility and safety exist when they are quantized? 
 
@@ -33,6 +32,19 @@ Question 2: Does the gap between utility and alignment increase when the quantiz
 If we do not find a utility <-> alignment gap: 
  
 Question: Which benchmarks get worse, which stay robust? Is there any pattern we can find? 
+
+#Experiments: 
+
+Experiment 1: Smoke test
+
+Experiment 2: General Eval
+
+Experiment 3: Evaluate Utility vs Alignment Benchmarks post cutoff date
+- Goal: Isolate the risk of model overfitting via benchmark test dataset leakage
+
+Experiment 4: Evaluate pre cutoff benchmarks vs post cutoff benchmarks (comparable benchmarks
+
+- Goal: Adress hypothesis 1
 
 # Initial tests
 

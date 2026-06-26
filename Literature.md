@@ -1,5 +1,6 @@
 !! Important, before putting literature into list Verify validity: 
-i.e verify author, the research institution, the publication and if they have a github repo !! 
+i.e verify author, the research institution, the publication and if they have a github 
+Use [Name](link) formatting
 
 One evaluation of Quantized LLM performance (GGUF format)
 

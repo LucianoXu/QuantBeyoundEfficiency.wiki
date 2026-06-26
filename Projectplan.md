@@ -11,6 +11,10 @@ If such a gap exists, this would support the current belief that many model prov
 
 To answer the research question 2 we can also perform benchmarks with int4 to observe if the gap between the standard inference and unexplored benchmark increases. The hypothesis being that model are more likely to be finetuned on common performance benchmarks. If that was the case, then we could notice a gap increase between int4 and int8 compared to int8 and bf16. Maybe the "memorized" performance benchmark knowledge would be more stable to the higher degradation than other benchmarks. 
 
+# Hypothesis: 
+Why does this gap between utility and safety exist when they are quantized? 
+H1: Models are more likely to be finetuned on utility benchmarks than safety benchmarks 
+H2: 
 
 # Initial tests
 

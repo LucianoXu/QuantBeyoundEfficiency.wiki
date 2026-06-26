@@ -1,10 +1,10 @@
-## Open Questions: 
+# Open Questions: 
 
 # In our evaluations, how do we isolate the confounding variables? 
 
 Quantization decay of a specific benchmark could be due to various reasons such as overfitting, various model capabilities, shallow alignment. 
 
-# **What benchmarks/eval methods do we choose?**
+## **What benchmarks/eval methods do we choose?**
 
 **Has been explored previously:** 
 (Interesting if we choose a novel quantization method)
@@ -26,7 +26,7 @@ Quantization decay of a specific benchmark could be due to various reasons such 
 
 
 
-# LM Eval Benchmark Candidates
+### LM Eval Benchmark Candidates
 
 [LM Eval Task Overview](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/README.md)
 

@@ -6,18 +6,12 @@
 Standard benchmarks such as accuracy in GSM8K have been well studied. The impact of inference acceleration on bias has been evaluated by [Kirsten et al.](https://arxiv.org/pdf/2410.22118), but since we are studying different models and methods, this would still be interesting research. Furthermore, we could test benchmarks such as [JailbreakBench](https://jailbreakbench.github.io/) or [Emergent Misalignment through ICL](https://arxiv.org/abs/2510.11288). Or compare the models capability to generate valid counterfactuals. 
 
 **RQ2:** Why do some benchmarks remain consistent with quantization, while others fall? 
+
 H1: Memorization => Test via perturbation
+
 H2: Inherent capability gap
 
-**RQ2:** Does the gap between commonly known pure performance benchmarks and benchmarks that test more edge cases/subtle behaviour change while comparing the different quantization methods? 
-
-If such a gap exists, this would support the current belief that many model providers are specifically training models to perform better on commonly used datasets. 
-
-To answer the research question 2 we can also perform benchmarks with int4 to observe if the gap between the standard inference and unexplored benchmark increases. The hypothesis being that model are more likely to be finetuned on common performance benchmarks. If that was the case, then we could notice a gap increase between int4 and int8 compared to int8 and bf16. Maybe the "memorized" performance benchmark knowledge would be more stable to the higher degradation than other benchmarks. 
-
-# Hypothesis: 
-
-Question: Why does this gap between utility and safety exist when they are quantized? 
+**RQ3**  Does this gap between utility and safety exist when they are quantized? 
 
 H1: Models are more likely to be finetuned on utility benchmarks than safety benchmarks, finetuned benchmarks are more stable to quantization.
 
@@ -29,8 +23,7 @@ H2: Alignment tasks are inherently more instable capabilities than pure utility 
 
 => Idea for mechanistic experiment: Are features associated with utility more robust to noise than features associated with alignment?  
 
-Question 2: Does the gap between utility and alignment increase when the quantization gets lower? Would support both H
-
+**RQ4:** Does the gap between utility benchmarks and alignment benchmarks increase with lower quantization levels? 
 
 
 If we do not find a utility <-> alignment gap: 
@@ -47,7 +40,7 @@ Experiment 2: General Eval
 Experiment 3: Evaluate Utility vs Alignment Benchmarks int4 vs int8 vs bf16 post cutoff date
 - Goal: Isolate the risk of model overfitting via benchmark test dataset leakage
 
-Experiment 4: Evaluate pre cutoff benchmarks vs post cutoff benchmarks (comparable benchmarks
+Experiment 4: Evaluate pre cutoff benchmarks vs post cutoff benchmarks (comparable benchmarks) or pre cutoff dat e
 
 Experiment 5: Evaluate other quantization methods (Like AWQ)
 

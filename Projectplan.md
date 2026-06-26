@@ -5,6 +5,10 @@
 
 Standard benchmarks such as accuracy in GSM8K have been well studied. The impact of inference acceleration on bias has been evaluated by [Kirsten et al.](https://arxiv.org/pdf/2410.22118), but since we are studying different models and methods, this would still be interesting research. Furthermore, we could test benchmarks such as [JailbreakBench](https://jailbreakbench.github.io/) or [Emergent Misalignment through ICL](https://arxiv.org/abs/2510.11288). Or compare the models capability to generate valid counterfactuals. 
 
+**RQ2:** Why do some benchmarks remain consistent with quantization, while others fall? 
+H1: Memorization => Test via perturbation
+H2: Inherent capability gap
+
 **RQ2:** Does the gap between commonly known pure performance benchmarks and benchmarks that test more edge cases/subtle behaviour change while comparing the different quantization methods? 
 
 If such a gap exists, this would support the current belief that many model providers are specifically training models to perform better on commonly used datasets. 

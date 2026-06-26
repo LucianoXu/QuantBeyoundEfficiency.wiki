@@ -11,7 +11,7 @@ H1: Memorization => Test via perturbation
 
 H2: Inherent capability gap
 
-**RQ3**  Does this gap between utility and safety exist when they are quantized? 
+**RQ3**  Is there a gap between utility and safety benchmarks when they are quantized? 
 
 H1: Models are more likely to be finetuned on utility benchmarks than safety benchmarks, finetuned benchmarks are more stable to quantization.
 

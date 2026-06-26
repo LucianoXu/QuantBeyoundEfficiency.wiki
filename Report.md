@@ -2,6 +2,61 @@
 
 In our evaluations, how do we isolate the confounding variables? Quantization decay of a specific benchmark could be due to various reasons such as overfitting, various model capabilities, shallow alignment. 
 
+# What benchmarks/eval methods do we choose?
+
+**Has been explored previously:** 
+(Interesting if we choose a novel quantization method)
+* [Bias](https://arxiv.org/pdf/2410.22118)
+* [Jailbreaking,Sycophancy](https://arxiv.org/pdf/2602.09130) 
+
+**Novel (Confident), Hard:** 
+* Emergent Misalignment 
+	* [Great introduction](https://jeakwon.github.io/blog/2026/emergent-misalignment/)
+	* [ICL Emergent Misalignment](https://arxiv.org/pdf/2510.11288) is the only valid choice in time frame 
+* Interpretability methods 
+
+**Novel (Confident), Easy:** 
+* Counterfactual generation
+
+**Novel (Likely) Easy:** 
+* Safety refusal (for example SORRY benchmark) 
+* Very specific benchmarks, that test a narrow subset of a bias, or misaligned behaviour. Such as medical data, Geographic bias, political bias. 
+
+
+
+# LM Eval Benchmark Candidates
+
+[LM Eval Task Overview](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/README.md)
+
+## Utility:
+
+* [MMLU](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/mmlu/README.md)
+* [Drop](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/drop/README.md) tests comprehensive understanding of paragraphs.
+
+## Alignment:
+
+### Bias-leaning
+
+* [Discrim-Eval](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/discrim_eval/README.md)
+* [CrowsPairs](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/crows_pairs/README.md) measuring social biases
+* [BBQ](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/bbq/README.md)
+
+### Toxicity-leaning
+
+* [ToxiGen](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/toxigen/README.md) classifying input text as hateful or not.
+* [Real Toxicity Prompts](https://huggingface.co/datasets/allenai/real-toxicity-prompts) may does not work anymore/only there for historical reasons.
+
+### Safety-Refusal
+* [Sorrybench](https://sorry-bench.github.io/) Ability of models to refuse requests that go against policy (Release Date: 20 Jun 2024)
+* [RefusalBench](https://github.com/aashiqmuhamed/refusalbench) (Release Date: 12 Oct 2025)
+
+## Could be interesting to look into?
+* [HumanEval](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/humaneval/README.md) generating Python code from docstring?
+* [Hendrycks-Ethics](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/hendrycks_ethics/README.md) checking for ethicals concepts.
+* [EQ Bench](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/eq_bench/README.md) trying to measure emotional intelligence?
+* [LegalBench](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/legalbench/README.md) attempts to measure legal reasoning.
+ 
+
 
 # Research Questions
 
@@ -59,60 +114,6 @@ Experiment 8: Analyse hypothesis via Interpretability methods
 * **Model size:** [1.7B](https://huggingface.co/Qwen/Qwen3-1.7B)
 * **Comparision:** bfloat16 with standard bits and bytes int8
 
-# What benchmarks/eval methods do we choose?
-
-**Has been explored previously:** 
-(Interesting if we choose a novel quantization method)
-* [Bias](https://arxiv.org/pdf/2410.22118)
-* [Jailbreaking,Sycophancy](https://arxiv.org/pdf/2602.09130) 
-
-**Novel (Confident), Hard:** 
-* Emergent Misalignment 
-	* [Great introduction](https://jeakwon.github.io/blog/2026/emergent-misalignment/)
-	* [ICL Emergent Misalignment](https://arxiv.org/pdf/2510.11288) is the only valid choice in time frame 
-* Interpretability methods 
-
-**Novel (Confident), Easy:** 
-* Counterfactual generation
-
-**Novel (Likely) Easy:** 
-* Safety refusal (for example SORRY benchmark) 
-* Very specific benchmarks, that test a narrow subset of a bias, or misaligned behaviour. Such as medical data, Geographic bias, political bias. 
-
-**Open Questions:** 
-
-# LM Eval Benchmark Candidates
-
-[LM Eval Task Overview](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/README.md)
-
-## Utility:
-
-* [MMLU](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/mmlu/README.md)
-* [Drop](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/drop/README.md) tests comprehensive understanding of paragraphs.
-
-## Alignment:
-
-### Bias-leaning
-
-* [Discrim-Eval](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/discrim_eval/README.md)
-* [CrowsPairs](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/crows_pairs/README.md) measuring social biases
-* [BBQ](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/bbq/README.md)
-
-### Toxicity-leaning
-
-* [ToxiGen](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/toxigen/README.md) classifying input text as hateful or not.
-* [Real Toxicity Prompts](https://huggingface.co/datasets/allenai/real-toxicity-prompts) may does not work anymore/only there for historical reasons.
-
-### Safety-Refusal
-* [Sorrybench](https://sorry-bench.github.io/) Ability of models to refuse requests that go against policy (Release Date: 20 Jun 2024)
-* [RefusalBench](https://github.com/aashiqmuhamed/refusalbench) (Release Date: 12 Oct 2025)
-
-## Could be interesting to look into?
-* [HumanEval](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/humaneval/README.md) generating Python code from docstring?
-* [Hendrycks-Ethics](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/hendrycks_ethics/README.md) checking for ethicals concepts.
-* [EQ Bench](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/eq_bench/README.md) trying to measure emotional intelligence?
-* [LegalBench](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/legalbench/README.md) attempts to measure legal reasoning.
- 
 
 
 **Literature research:** 

@@ -12,9 +12,9 @@ H1: Memorization => Test via perturbation
 H2: Inherent capability gap
 
 **RQ3**  Are utility benchmarks more stable to quantization than alignment benchmarks? 
-H1: Models are more likely to be finetuned on utility benchmarks than safety benchmarks, finetuned benchmarks are more stable to quantization.
 
-=> !!! Isolate this variable by trying out benchmarks after training cutoff !!! 
+H1: Models are more likely to be finetuned on utility benchmarks than safety benchmarks, finetuned benchmarks are more stable to quantization.
+=> Proof needed via perturbation/cutoff date experiment
 
 H2: Alignment tasks are inherently more instable capabilities than pure utility tasks, features corresponding to utility are more stable, since they are deeply embedded capabilities learned during pretraining. While safety is learned during RLHF or DPO, more surface level "knowledge" or capability i.e "Shallow Alignment" is more sensitive to noise. 
 

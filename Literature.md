@@ -3,7 +3,7 @@ i.e verify author, the research institution, the publication and if they have a 
 
 # Quantization 
 
-- This paper supports the hypothesis that safety evals show less robustness than utility evals for quantization. In Section 3.2 this is shown. [Assessing Safety Risks and Quantization-aware Safety Patching for Quantized Large Language Models] https://openreview.net/pdf?id=jywq7qJLt5
+- This paper supports the hypothesis that safety evals show less robustness than utility evals for quantization. In Section 3.2 this is shown. [Assessing Safety Risks and Quantization-aware Safety Patching for Quantized Large Language Models](https://openreview.net/pdf?id=jywq7qJLt5)
 
 - One evaluation of Quantized LLM performance (GGUF format) [A Systematic Evaluation of On-Device LLMs: Quantization,
 Performance, and Resources](https://arxiv.org/pdf/2505.15030)
@@ -11,4 +11,4 @@ They compared models of different size with different GGUF quantization configur
 
 - [Alignment Collapse Under KV Cache Quantization](https://arxiv.org/pdf/2606.09864) argue that activation quantization of the KV Cache can destroy safety alignment while maintaining perplexity
 
-- [An Empirical Study of Qwen3 Quantization] https://arxiv.org/pdf/2505.02214v1 Supports 
+- [An Empirical Study of Qwen3 Quantization](https://arxiv.org/pdf/2505.02214v1) Analyses performance of Qwen3 under a wide range of quantization types

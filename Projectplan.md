@@ -40,15 +40,17 @@ Experiment 2: General Eval
 Experiment 3: Evaluate Utility vs Alignment Benchmarks int4 vs int8 vs bf16 post cutoff date
 - Goal: Isolate the risk of model overfitting via benchmark test dataset leakage
 
-Experiment 4: Evaluate pre cutoff benchmarks vs post cutoff benchmarks (comparable benchmarks) or pre cutoff dat e
+Experiment 4: Evaluate pre cutoff benchmarks vs post cutoff benchmarks (comparable benchmarks) 
 
-Experiment 5: Evaluate other quantization methods (Like AWQ)
+Experiment 5: perturbed vs unperturbed both pre cutoff
 
-Experiment 6: Test novel benchmarks methods
+Experiment 6: Evaluate other quantization methods (Like AWQ)
 
-Experiment 7: Analyse hypothesis via Interpretability methods 
+Experiment 7: Test novel benchmarks methods
 
-- Goal: Adress hypothesis 1
+Experiment 8: Analyse hypothesis via Interpretability methods 
+
+- Goal: Address hypothesis 1
 
 # Initial tests
 

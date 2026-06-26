@@ -1,4 +1,4 @@
-!! Important, before putting literature into list, verify author, the research institution and the publication !! 
+!! Important, before putting literature into list, verify author, the research institution, the publication and if they have a github repo !! 
 
 One evaluation of Quantized LLM performance (GGUF format)
 

@@ -45,6 +45,12 @@ Experiment 3: Evaluate Utility vs Alignment Benchmarks int4 vs int8 vs bf16 post
 
 Experiment 4: Evaluate pre cutoff benchmarks vs post cutoff benchmarks (comparable benchmarks
 
+Experiment 5: Evaluate other quantization methods (Like AWQ)
+
+Experiment 6: Test novel benchmarks methods
+
+Experiment 7: Analyse hypothesis via Interpretability methods 
+
 - Goal: Adress hypothesis 1
 
 # Initial tests

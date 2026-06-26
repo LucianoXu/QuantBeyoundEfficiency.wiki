@@ -1,8 +1,10 @@
-# Open Questions: 
+## Open Questions: 
 
-In our evaluations, how do we isolate the confounding variables? Quantization decay of a specific benchmark could be due to various reasons such as overfitting, various model capabilities, shallow alignment. 
+# In our evaluations, how do we isolate the confounding variables? 
 
-What benchmarks/eval methods do we choose?
+Quantization decay of a specific benchmark could be due to various reasons such as overfitting, various model capabilities, shallow alignment. 
+
+# **What benchmarks/eval methods do we choose?**
 
 **Has been explored previously:** 
 (Interesting if we choose a novel quantization method)

@@ -1,3 +1,5 @@
+!! Important, before putting literature into list, verify author, the research institution and the publication !! 
+
 One evaluation of Quantized LLM performance (GGUF format)
 
 https://arxiv.org/pdf/2505.15030

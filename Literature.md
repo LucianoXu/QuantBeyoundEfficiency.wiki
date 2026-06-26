@@ -15,3 +15,5 @@ They compared models of different size with different GGUF quantization configur
 - [Alignment Collapse Under KV Cache Quantization](https://arxiv.org/pdf/2606.09864) argue that activation quantization of the KV Cache can destroy safety alignment while maintaining perplexity
 
 - [An Empirical Study of Qwen3 Quantization](https://arxiv.org/pdf/2505.02214v1) Analyses performance of Qwen3 under a wide range of quantization types
+
+- [The Impact of Inference Acceleration on Bias of LLMs](https://arxiv.org/pdf/2410.22118) (Zafar paper from lecture) Analyzes the impact of AWQ, INT4, INT8 on LLaMA-2, Mistral and LLaMA-3.1. **AWQ increases bias the most consistently. **

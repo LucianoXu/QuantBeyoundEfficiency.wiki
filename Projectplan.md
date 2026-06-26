@@ -65,6 +65,7 @@ https://openreview.net/pdf?id=jywq7qJLt5
 * [HumanEval](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/humaneval/README.md) generating Python code from docstring?
 * [Hendrycks-Ethics](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/hendrycks_ethics/README.md) checking for ethicals concepts.
 * [EQ Bench](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/eq_bench/README.md) trying to measure emotional intelligence?
+* [LegalBench](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/legalbench/README.md) attempts to measure legal reasoning.
  
 # Plan: 
 **First Week:** 

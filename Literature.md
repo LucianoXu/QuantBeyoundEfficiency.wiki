@@ -1,5 +1,5 @@
 !! Important, before putting literature into list Verify validity: 
-i.e verify author, the research institution, the publication and if they have a github  !! 
+i.e verify author, the research institution, the publication or if they have a github  !! 
 
 !! please use the predefined structure for the links !!
 

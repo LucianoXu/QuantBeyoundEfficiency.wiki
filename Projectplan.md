@@ -12,13 +12,15 @@ If such a gap exists, this would support the current belief that many model prov
 To answer the research question 2 we can also perform benchmarks with int4 to observe if the gap between the standard inference and unexplored benchmark increases. The hypothesis being that model are more likely to be finetuned on common performance benchmarks. If that was the case, then we could notice a gap increase between int4 and int8 compared to int8 and bf16. Maybe the "memorized" performance benchmark knowledge would be more stable to the higher degradation than other benchmarks. 
 
 # Hypothesis: 
-If we confirm the utility <-> alignment gap: 
+If we confirm the utility <-> alignment gap with benchmarks: 
 
 Question: Why does this gap between utility and safety exist when they are quantized? 
 
-H1: Models are more likely to be finetuned on utility benchmarks than safety benchmarks, finetuned benchmarks are more stable to quantization
-
-H2: Alignment tasks are inherently more fuzzy or difficult than pure utility tasks, therefore models struggle. 
+H1: Models are more likely to be finetuned on utility benchmarks than safety benchmarks, finetuned benchmarks are more stable to quantization.
+=> Mechanistic or background evidence required. 
+H2: Alignment tasks are inherently more instable capabilities than pure utility tasks, features corresponding to utility are more stable, since they are deeply embedded capabilities learned during pretraining. While safety is learned during RLHF or DPO, more surface level "knowledge" or capability i.e "Shallow Alignment" is more sensitive to noise. 
+=> [Safety Alignment Should Be Made More Than Just a Few Tokens Deep](https://arxiv.org/pdf/2406.05946) Shallow Alignment has been studied previously 
+=> Idea for mechanistic experiment: Are features associated with utility more robust to noise than features associated with alignment?  
 
 If we do not find a utility <-> alignment gap: 
  

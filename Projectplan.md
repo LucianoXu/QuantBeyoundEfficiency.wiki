@@ -86,6 +86,7 @@ Question: Which benchmarks get worse, which stay robust? Is there any pattern we
 
 ### Safety-Refusal
 * [Sorrybench](https://sorry-bench.github.io/) Ability of models to refuse requests that go against policy (Release Date: 20 Jun 2024)
+* [RefusalBench](https://github.com/aashiqmuhamed/refusalbench) (Release Date: 12 Oct 2025)
 
 ## Could be interesting to look into?
 * [HumanEval](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/lm_eval/tasks/humaneval/README.md) generating Python code from docstring?

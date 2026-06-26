@@ -33,11 +33,12 @@ If we do not find a utility <-> alignment gap:
  
 Question: Which benchmarks get worse, which stay robust? Is there any pattern we can find? 
 
-#Experiments: 
+# Experiments: 
 
 Experiment 1: Smoke test
 
 Experiment 2: General Eval
+- Goal: Do a broad eval of the models capabilities
 
 Experiment 3: Evaluate Utility vs Alignment Benchmarks post cutoff date
 - Goal: Isolate the risk of model overfitting via benchmark test dataset leakage

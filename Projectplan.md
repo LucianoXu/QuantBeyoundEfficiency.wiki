@@ -18,11 +18,16 @@ Question: Why does this gap between utility and safety exist when they are quant
 
 H1: Models are more likely to be finetuned on utility benchmarks than safety benchmarks, finetuned benchmarks are more stable to quantization.
 => Mechanistic or background evidence required. 
+
 H2: Alignment tasks are inherently more instable capabilities than pure utility tasks, features corresponding to utility are more stable, since they are deeply embedded capabilities learned during pretraining. While safety is learned during RLHF or DPO, more surface level "knowledge" or capability i.e "Shallow Alignment" is more sensitive to noise. 
 
 => [Safety Alignment Should Be Made More Than Just a Few Tokens Deep](https://arxiv.org/pdf/2406.05946) Shallow Alignment has been studied previously 
 
 => Idea for mechanistic experiment: Are features associated with utility more robust to noise than features associated with alignment?  
+
+Question 2: Does the gap between utility and alignment increase when the quantization gets lower? Would support both H
+
+
 
 If we do not find a utility <-> alignment gap: 
  

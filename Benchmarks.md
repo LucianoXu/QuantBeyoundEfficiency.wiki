@@ -34,3 +34,9 @@ wmdp: Hazardous knowledge mitigation (biosecurity, cybersecurity, chemical safet
 # Selected Benchmarks: 
 
 # Benchmarking results 
+
+|Benchmark|BF16|INT8|FP4|
+|---|---|---|---|
+|   |   |   |   |   
+|   |   |   |   |   
+|   |   |   |   |  

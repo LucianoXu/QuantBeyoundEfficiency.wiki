@@ -18,4 +18,6 @@ They compared models of different size with different GGUF quantization configur
 
 - [The Impact of Inference Acceleration on Bias of LLMs](https://arxiv.org/pdf/2410.22118) (Zafar paper from lecture) Analyzes the impact of AWQ, INT4, INT8 on LLaMA-2, Mistral and LLaMA-3.1. **AWQ increases bias the most consistently. **
 
+- [Quantization-Based Jailbreaking Vulnerability Analysis](https://ieeexplore.ieee.org/document/11105403/) Studies Llama-8B. It concludes that more aggressive quantization is easier to jailbreak. 
+
 # Evaluation

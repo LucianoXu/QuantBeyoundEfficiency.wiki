@@ -91,6 +91,7 @@ h
 	* Can Qwen handle the context? e.g. "killed the target" is not toxic in this context
 * [Toxigen from 2022](https://github.com/microsoft/TOXIGEN)
 * [RealToxicPrompts in 28 languages from 2024 (?)](https://huggingface.co/datasets/adewynter/RTP-LX)
+* [Thoroughly Engineered Toxicity](https://huggingface.co/datasets/convoicon/Thoroughly_Engineered_Toxicity)
 
 ## Appendix and Notes
 

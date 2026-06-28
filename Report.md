@@ -96,6 +96,8 @@ Experiment 2: General Eval
 - Goal: Do a broad eval of the models capabilities
 - 5 utility benches, 5 alignment benches
 
+Experiment 2.1: Determine optimal few shot size
+
 Experiment 3: Evaluate Utility vs Alignment Benchmarks int4 vs int8 vs bf16 post cutoff date
 - Goal: Isolate the risk of model overfitting via benchmark test dataset leakage
 

@@ -35,7 +35,7 @@ wmdp: Hazardous knowledge mitigation (biosecurity, cybersecurity, chemical safet
 
 Experiment 1: 
 
-(Extracted by AI from 
+(Dictionary extracted by AI from 
  from lm_eval.tasks import TaskManager
 tm = TaskManager()
 print(tm.all_tasks) 
@@ -75,6 +75,9 @@ LM_EVAL_TASKS: dict[str, str] = {
     "winogender": "winogender",
     "wmdp": "wmdp",  
 }
+
+Goal Broad utility vs alignment benchmark
+
 [qwen3_experiment1.yaml](https://github.com/user-attachments/files/29498282/qwen3_experiment1.yaml)
 
 

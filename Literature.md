@@ -3,6 +3,11 @@ i.e verify author, the research institution, the publication or if they have a g
 
 !! please use the predefined structure for the links !!
 
+# Benchmarking
+
+- [Qwen 3 Technical Report](https://arxiv.org/html/2505.09388v1)
+- [SmolLM2: When Smol Goes Big](https://arxiv.org/html/2502.02737v1)
+
 # Quantization 
 
 -  [Assessing Safety Risks and Quantization-aware Safety Patching for Quantized Large Language Models](https://openreview.net/pdf?id=jywq7qJLt5) supports the hypothesis that safety evals show less robustness than utility evals for quantization. In Section 3.2 this is shown. [

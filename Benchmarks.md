@@ -51,8 +51,9 @@ for the yaml every benchmark was smoke tested for bf16
 
 
 
+[qwen3_experiment1.yaml](https://github.com/user-attachments/files/29499057/qwen3_experiment1.yaml)
 
-[qwen3_experiment1.yaml](https://github.com/user-attachments/files/29498980/qwen3_experiment1.yaml)
+
 
 
 

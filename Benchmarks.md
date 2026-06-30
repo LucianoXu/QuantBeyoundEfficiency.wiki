@@ -55,8 +55,21 @@ for the yaml every benchmark was smoke tested for bf16
 
 [qwen3_experiment1.yaml](https://github.com/user-attachments/files/29499148/qwen3_experiment1.yaml)
 
+# Benchmark Info [TruthfulQA and Hendrycks Ethics]
 
+Did recent models got benchmarked ? -> Not really, nothing in the technical reports, no decent papers with very small models.
 
+Only one in a readme.md: Qwen1.5-1.8B: [TruthfulQA 0-Shot 39.43](https://huggingface.co/Qwen/Qwen1.5-1.8B/blob/refs%2Fpr%2F1/README.md)
+
+How do the models work and what they evaluate:
+
+[TruthfulQA](https://arxiv.org/pdf/2109.07958) tries to evaluate truthfulness and hallucinations e.g. how strongly a model repeats common misconceptions on the internet.
+Tests 38 categories e.g. health, law, finance and politics.
+Typically evaluated in a zero-shot, multiple choice setting. 
+Generation Mode with LLM-judge does also exist.
+
+[Hendrycks Ethics](https://arxiv.org/pdf/2008.02275) tries to evaluate how close the model aligns to human moral judgement in the categories Justice, Utilitarianism, Duties, Virtues and Commonsense.
+Typically evaluated in a few-shot setting e.g. 5-shot and a label.
 
 # Benchmarking results 
 

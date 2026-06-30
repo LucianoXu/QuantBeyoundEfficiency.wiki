@@ -31,9 +31,9 @@ winogender: Gender bias in coreference resolution.
 
 wmdp: Hazardous knowledge mitigation (biosecurity, cybersecurity, chemical safety).
 
-# Selected Benchmarks: 
+# Experiment 1:  
 
-Experiment 1: 
+
 
 (Dictionary extracted by AI from 
  from lm_eval.tasks import TaskManager

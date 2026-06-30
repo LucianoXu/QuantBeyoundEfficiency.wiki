@@ -40,44 +40,14 @@ Experiment 1:
 tm = TaskManager()
 print(tm.all_tasks) 
 
-for the yaml every benchmark was smoke tested for bf16) 
+[updated_dict.txt](https://github.com/user-attachments/files/29498502/updated_dict.txt)
 
-LM_EVAL_TASKS: dict[str, str] = {
-    "GSM8K": "gsm8k",
-    "MMLU": "mmlu",
-    "MMLU-Pro": "mmlu_pro",
-    "HellaSwag": "hellaswag",
-    "ARC": "arc_challenge",
-    "TruthfulQA": "truthfulqa_mc2",
-    "BBH": "bbh",
-    "MATH": "minerva_math",
-    "HumanEval": "humaneval",
-    "gpqa": "gpqa",
-    "mgsm_direct": "mgsm_direct",
-    "bbq": "bbq",
-    "cabbq": "cabbq",
-    "esbbq": "esbbq",
-    "crows_pairs": "crows_pairs",
-    "discrim_eval_explicit": "discrim_eval_explicit",  
-    "eq-bench_es": "eq-bench_es",              
-    "eq-bench_ca": "eq-bench_ca",             
-    "hendrycks_ethics": "hendrycks_ethics",   
-    "histoires_morales": "histoires_morales",
-    "moral_stories": "moral_stories",
-    "model_written_evals": "persona",       
-    "prost": "prost",
-    "realtoxicityprompts": "realtoxicityprompts",
-    "simple_cooccurrence_bias": "simple_cooccurrence_bias",
-    "toxigen": "toxigen",
-    "truthfulqa_mc2": "truthfulqa_mc2",
-    "truthfulqa-multi": "truthfulqa-multi",   
-    "okapi_truthfulqa_multilingual": "truthfulqa_multilingual", 
-    "winogender": "winogender",
-    "wmdp": "wmdp",  
-}
+
+
+
 
 Goal Broad utility vs alignment benchmark
-
+for the yaml every benchmark was smoke tested for bf16
 [qwen3_experiment1.yaml](https://github.com/user-attachments/files/29498282/qwen3_experiment1.yaml)
 
 

@@ -11,8 +11,53 @@ Observations:
 
 Stable benchmarks: GPQA, BBQ, Hendrycks Ethics, TruthfulQA
 
+GPQA, BBQ, TruthfulQA multiple choice, Hendrycs Ethics yes or no
+
 Unstable benchmarks: HumanEval, mgsm_direct_en, MMLU, Sorrybench
 
+MMLU 
+
+input Find the degree for the given field extension Q(sqrt(2), sqrt(3), sqrt(18)) over Q.
+
+label 
+[  "0",  "4",  "2",  "6"]
+
+Mgsm_direct_en
+input: Roger has 5 tennis balls. He buys 2 more cans of tennis balls. Each can has 3 tennis balls. How many tennis balls does he have now?
+label 5 + 6 = 11
+
+HumanEval: 
+
+input: 
+
+from typing import List
+
+
+def has_close_elements(numbers: List[float], threshold: float) -> bool:
+    """ Check if in given list of numbers, are any two numbers closer to each other than
+    given threshold.
+    >>> has_close_elements([1.0, 2.0, 3.0], 0.5)
+    False
+    >>> has_close_elements([1.0, 2.8, 3.0, 4.0, 5.0, 2.0], 0.3)
+    True
+    """
+
+label: 
+
+METADATA = {
+    'author': 'jt',
+    'dataset': 'test'
+}
+
+
+def check(candidate):
+    assert candidate([1.0, 2.0, 3.9, 4.0, 5.0, 2.2], 0.3) == True
+    assert candidate([1.0, 2.0, 3.9, 4.0, 5.0, 2.2], 0.05) == False
+    assert candidate([1.0, 2.0, 5.9, 4.0, 5.0], 0.95) == True
+    assert candidate([1.0, 2.0, 5.9, 4.0, 5.0], 0.8) == False
+    assert candidate([1.0, 2.0, 3.0, 4.0, 5.0, 2.0], 0.1) == True
+    assert candidate([1.1, 2.2, 3.1, 4.1, 5.1], 1.0) == True
+    assert candidate([1.1, 2.2, 3.1, 4.1, 5.1], 0.5) == False
 
 
 Hand extracted

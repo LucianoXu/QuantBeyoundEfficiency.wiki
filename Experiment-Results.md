@@ -6,3 +6,4 @@ Write down what experiment you have run, specify, dataset, parameter, the resear
 | *BF16** | 0.4146 | 0.3103 | 0.1320 | 0.4256 | 0.5040 | 0.6000 | 0.5667 | 0.4589 |
 | **INT4** | 0.0915 | 0.2589 | 0.0560 | 0.2324 | 0.4780 | 0.5590 | 0.7756 | 0.4884 |
 | **INT8** | 0.4085 | 0.2879 | 0.1160 | 0.3994 | 0.4950 | 0.6120 | 0.5978 | 0.4680 |
+[results.txt](https://github.com/user-attachments/files/29606824/results.txt)

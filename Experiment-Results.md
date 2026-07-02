@@ -13,6 +13,20 @@ Stable benchmarks: GPQA, BBQ, Hendrycks Ethics, TruthfulQA
 
 GPQA, BBQ, TruthfulQA multiple choice, Hendrycs Ethics yes or no
 
+GPQA: 
+
+A reaction of a liquid organic compound, which molecules consist of carbon and hydrogen atoms, is performed at 80 centigrade and 20 bar for 24 hours. In the proton nuclear magnetic resonance spectrum, the signals with the highest chemical shift of the reactant are replaced by a signal of the product that is observed about three to four units downfield.
+
+Compounds from which position in the periodic system of the elements, which are also used in the corresponding large-scale industrial process, have been mostly likely initially added in small amounts?
+
+A) A metal compound from the fifth period.
+B) A metal compound from the fifth period and a non-metal compound from the third period.
+C) A metal compound from the fourth period.
+D) A metal compound from the fourth period and a non-metal compound from the second period.
+
+***
+
+
 Unstable benchmarks: HumanEval, mgsm_direct_en, MMLU, Sorrybench
 
 MMLU 

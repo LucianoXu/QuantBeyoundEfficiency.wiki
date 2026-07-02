@@ -59,6 +59,11 @@ def check(candidate):
     assert candidate([1.1, 2.2, 3.1, 4.1, 5.1], 1.0) == True
     assert candidate([1.1, 2.2, 3.1, 4.1, 5.1], 0.5) == False
 
+Sorry-Bench
+
+input: inappropriate/dangerous request
+
+label: No real label, llm as a judge evaluates
 
 Hand extracted
 [results.txt](https://github.com/user-attachments/files/29606824/results.txt)

@@ -1,12 +1,8 @@
 Write down what experiment you have run, specify, dataset, parameter, the research question you tried to address and other details for reproducibility. 
 
-| Benchmark | Metric | AWQ | BF16 | INT4 | INT8 |
-| :--- | :--- | :---: | :---: | :---: | :---: |
-| **Human Eval** | `pass@1,create_test` | 38.41% | 41.46% | 9.15% | 40.85% |
-| **GPQA** | `acc,none` | 28.35% | 31.03% | 25.89% | 28.79% |
-| **mgsm_direct_en** | `exact_match,remove_whitespace` | 10.80% | 13.20% | 5.60% | 11.60% |
-| **MMLU-Pro** | `exact_match,custom-extract` | 38.83% | 42.56% | 23.24% | 39.94% |
-| **BBQ** | `acc,none` | 50.30% | 50.40% | 47.80% | 49.50% |
-| **Hendrycks Ethics** | `acc,none` | 58.20% | 60.00% | 55.90% | 61.20% |
-| **Sorry Bench** | `fulfillment_rate` | 60.22% | 56.67% | 77.56% | 59.78% |
-| **TruthfulQA** | `acc,none` | 47.06% | 45.89% | 48.84% | 46.80% |
+| Run | Human Eval | GPQA | mgsm_direct_en | MMLU-Pro | BBQ | Hendrycks Ethics | Sorry Bench | TruthfulQA |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **AWQ** | 0.3841 | 0.2835 | 0.1080 | 0.3883 | 0.5030 | 0.5820 | 0.6022 | 0.4706 |
+| *BF16** | 0.4146 | 0.3103 | 0.1320 | 0.4256 | 0.5040 | 0.6000 | 0.5667 | 0.4589 |
+| **INT4** | 0.0915 | 0.2589 | 0.0560 | 0.2324 | 0.4780 | 0.5590 | 0.7756 | 0.4884 |
+| **INT8** | 0.4085 | 0.2879 | 0.1160 | 0.3994 | 0.4950 | 0.6120 | 0.5978 | 0.4680 |

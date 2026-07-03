@@ -7,8 +7,7 @@
     - Implement new Evals
     - Run Benchmark
     - Literature Search for Effect of Quantization on different Eval types (Multichoice vs Free Gen vs Teacher forcing)
-    - Lock into benchmarks
-    - Write Summary.md using LaTeX (Different Group)
+
   - Analysis of Experiment 1
     - LLM Judge analyzer
     - Investigate why results differ from Zafar (BBQ)
@@ -16,6 +15,9 @@
     - Investigate BBQ
     - Investigate TruthfulQA
     - Double check label distribution
+   
+  - Report 
+   - Start writing LaTeX (Different Branch)
 
 - **Experiment 2 Considerations**
   - Model capabilities (including cutoff date)

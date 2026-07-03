@@ -3,18 +3,15 @@
 ## To Do List 1 (Center-Bottom)
 * `-> AWQ Lit Res.`
 * **`To DO: ->`**
+    Experiment 2
     * `-> Find more Evals to complete table`
-    * `-> LLM Judge analyzer`
     * `-> Implement new Evals`
     * `-> Run Benchmark`
-    * `-> Literature Search for Robust design choices`
+    * `-> Literature Search for Effect on Quantization on different Eval types (Multichoice vs Free Gen vs Teacher forcing)`
     * `-> Lock into benchmarks`
     * `-> Summary.md (Latex!) Diffent Group`
-
----
-
-## To Do List 2 (Right-Bottom, under RQ3)
-* **`To Do:`**
+    Analysis of Experiment 1
+    * `-> LLM Judge analyzer`
     * `-> Why differ from Zafar (BBQ)`
     * `-> LLM Judge to eval results`
     * `-> Investigate BBQ`

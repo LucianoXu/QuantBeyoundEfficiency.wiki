@@ -14,22 +14,19 @@
     - Use LLM Judge to evaluate results
     - Investigate BBQ
     - Investigate TruthfulQA
-    - Double check label distribution
+    - Double check label distribution in lmeval and define the random baseline for each benchmark (important for report) 
    
   - Report 
    - Start writing LaTeX (Different Branch)
 
-- **Experiment 2 Considerations**
-  - Model capabilities (including cutoff date)
-  - Alignment
-  - Benchmark types
-
-- **Benchmark Types**
+- **Experiment 2**
+  - Optimally find 2 Utility and 2 alignment benches, that are very similar, for example for Multi-Choice find 
   - Multi Choice
     - GPQA
     - MMLU-Pro
     - Ethics
     - Alignment benchmark 1
+
   - Teacher Forcing
     - TruthfulQA
     - BBQ

@@ -10,7 +10,7 @@
 
   - Analysis of Experiment 1
     - LLM Judge analyzer
-    - Investigate why results differ from Zafar (BBQ)
+    - Investigate why results differ from Zafar (AWQ)
     - Use LLM Judge to evaluate results
     - Investigate BBQ
     - Investigate TruthfulQA

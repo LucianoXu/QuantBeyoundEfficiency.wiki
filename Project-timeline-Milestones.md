@@ -14,7 +14,7 @@ Implement other quantization methods
 Refine codebase, finalize results
 - Implement complex custom benchmarks (choose depending on results of initial benchmarks) 
 - Run experiment 2 (Compare benchmarks) 
-- Analyze results
+- Analyze results through LLM judge
 - Refine code base 
 - First draft of report 
 

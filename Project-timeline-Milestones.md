@@ -7,22 +7,13 @@ Broad exploration, find a novel angle to the RQ, find evidence for or against th
 
 2. Week
 Tighten down hypothesis, perform multiple evals to confirm or deny hypothesis
-
-- Analyze results of benchmarks -> Based on outcome the further progress could change 
-Potential outcomes: 
--> results hint to hypothesis "benchmark overfitting" 
--> results hint to hypothesis "alignment vs utility gap" 
--> results are uninteresting
--> results go against the hypothesis 
-
-!! Vague since we need to act based on initial benchmark results on monday !! 
-- Analysis of quantization with interpretability methods to answer research questions
-- Implement complex custom benchmarks (choose depending on results of initial benchmarks) 
-- Run evals for new methods 
+Analyse first experiment results 
+Implement other quantization methods
 
 3. Week  
 Refine codebase, finalize results
-
+- Implement complex custom benchmarks (choose depending on results of initial benchmarks) 
+- Run experiment 2 (Compare benchmarks) 
 - Analyze results
 - Refine code base 
 - First draft of report 

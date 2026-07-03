@@ -13,7 +13,7 @@ Implement other quantization methods
 3. Week  
 Refine codebase, finalize results
 - Implement complex custom benchmarks (choose depending on results of initial benchmarks) 
-- Run experiment 2 (Compare benchmarks) 
+- Run experiment 2 (Compare eval types (multiple choice, teacher forcing vs free gen) 
 - Analyze results through LLM judge
 - Refine code base 
 - First draft of report 

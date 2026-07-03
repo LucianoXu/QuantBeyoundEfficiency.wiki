@@ -20,7 +20,8 @@
    - Start writing LaTeX (Different Branch)
 
 - **Experiment 2**
-  - Optimally find 2 Utility and 2 alignment benches, that are very similar, for example for Multi-Choice find 
+  - Optimally find 2 Utility and 2 alignment benches, that are very similar, for example for Multi-Choice each option should have the same amount of choices and the same random baseline
+
   - Multi Choice
     - GPQA
     - MMLU-Pro

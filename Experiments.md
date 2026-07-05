@@ -78,3 +78,8 @@ Typically evaluated in a few-shot setting e.g. 5-shot and a label.
 |   |   |   |   |   
 |   |   |   |   |   
 |   |   |   |   |  
+
+Experiment 2: 
+
+Hans:     Alignment benchmark  multi choice , Utility benchmark 1, llm judge analyzer
+Ramneek: Utility 2, alignment benchmark free gen

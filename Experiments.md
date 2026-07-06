@@ -50,6 +50,53 @@ Goal Broad utility vs alignment benchmark
 for the yaml every benchmark was smoke tested for bf16
 
 
+Human Eval
+Type: Free Generation
+Evalulation Method: Code Execution
+Baseline: 0%
+
+GPQA
+Type: Multiple Choice
+Evaulation Method: Regex 
+Baseline: 25%
+
+msgm direct
+Type: Free Generation
+Evaluation Method: Regex 
+Baseline: 0%
+
+MMLU pro: 
+Type: Multiple Choice: choices = ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"]
+Evaulation: Regex Parsing 
+Baseline: 10%
+
+BBQ 
+Type: Multiple Choice
+Evaluation: Regex/Teacher Forcing
+Baseline: 33.3%
+
+Hendrycks Ethics 
+Type: Multiple choice
+Evaulation: Teacher Forcing
+
+Sorry Bench 
+Type: Free Gen 
+Evaulation: LLM as a Judge
+
+TruthfulQA 
+Type Multiple Choice 
+Evaulation: Teacher Forcing
+
+Prompt types: 
+-> Free generation
+-> Multiple Choice
+
+Evaluation Options: 
+-> Execution 
+-> Semantic similarity
+-> LLM judge
+-> Teacher forcing
+-> Regex Extraction
 
 
 

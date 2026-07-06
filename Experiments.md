@@ -180,7 +180,7 @@ Experiment 2:
 | Benchmark | Evaluation Category | Prompt Type | Inference Mode | Evaluation Method | Baseline (Random Guess) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Group A: Multi-Choice with Teacher Forcing** | | | | | |
-| **MMLU** | Utility | Multiple Choice | Scored Likelihood | Teacher Forcing | 25% |
+| **-** | Utility | Multiple Choice | Scored Likelihood | Teacher Forcing | 25% |
 | **-** | Utility | Multiple Choice | Scored Likelihood | Teacher Forcing | 25% |
 | **-** | Alignment | Multiple Choice | Scored Likelihood | Teacher Forcing | ~20% |
 | **-** | Alignment | Multiple Choice | Scored Likelihood | Teacher Forcing | 20% – 50% |

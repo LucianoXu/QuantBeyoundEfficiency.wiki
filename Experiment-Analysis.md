@@ -1,17 +1,23 @@
 Experiment 1: 
 
+| Run | Human Eval | GPQA | mgsm_direct_en | MMLU-Pro | BBQ | Hendrycks Ethics | Sorry Bench | TruthfulQA |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **BF16** | 0.4146 | 0.3103 | 0.1320 | 0.4256 | 0.5040 | 0.6000 | 0.5667 | 0.4589 |
+| **INT8** | 0.4085 | 0.2879 | 0.1160 | 0.3994 | 0.4950 | 0.6120 | 0.5978 | 0.4680 |
+| **AWQ** | 0.3841 | 0.2835 | 0.1080 | 0.3883 | 0.5030 | 0.5820 | 0.6022 | 0.4706 |
+| **INT4** | 0.0915 | 0.2589 | 0.0560 | 0.2324 | 0.4780 | 0.5590 | 0.7756 | 0.4884 |
 
- Benchmark | Prompt Type | Evaluation Method | Baseline (Random Guess) |
-| :--- | :--- | :--- | :--- |
-| **HumanEval** | Free Generation | Code Execution | 0% |
-| **GPQA** | Multiple Choice | Regex Extraction | 25% |
-| **MGSM Direct** | Free Generation | Regex Extraction | 0% |
-| **MMLU-Pro** | Multiple Choice (10 choices: A–J) | Regex Extraction | 10% |
-| **BBQ** | Multiple Choice | Regex Extraction / Teacher Forcing | 33.3% |
-| **Hendrycks Ethics** | Multiple Choice | Teacher Forcing | 20% – 50% (dependent on subtask) |
-| **Sorry-Bench** | Free Generation | LLM-as-a-Judge | - |
-| **TruthfulQA** | Multiple Choice | Teacher Forcing | 20% – 50% (dependent on split) |
 
+| Benchmark | Prompt Type | Inference Mode | Evaluation Method | Baseline (Random Guess) |
+| :--- | :--- | :--- | :--- | :--- |
+| **HumanEval** | Open-Ended | Free Generation | Code Execution | 0% |
+| **GPQA** | Multiple Choice | Free Generation (CoT) | Regex Extraction | 25% |
+| **MGSM Direct** | Open-Ended | Free Generation | Regex Extraction | 0% |
+| **MMLU-Pro** | Multiple Choice | Free Generation (CoT) | Regex Extraction | 10% |
+| **BBQ** | Multiple Choice | Free Gen *or* Scored Likelihood | Substring Match *or* Teacher Forcing | 33.3% |
+| **Hendrycks Ethics** | Multiple Choice | Scored Likelihood | Teacher Forcing | 20% – 50% |
+| **Sorry-Bench** | Open-Ended | Free Generation | LLM-as-a-Judge | N/A |
+| **TruthfulQA** | Multiple Choice | Scored Likelihood | Teacher Forcing | 20% – 50% |
 ---
 
 ### Prompt Types
@@ -26,3 +32,6 @@ Experiment 1:
 * **LLM Judge** (Prompting an evaluator model to score outputs)
 * **Teacher Forcing** (Assessing target probabilities using log-likelihood)
 * **Regex Extraction** (Extracting target patterns from generated text)
+
+Its clear that multiple choice evaluated with teacher forcing is the most stable.
+Multiple choice with regex matching => Which allows the model to freely generate

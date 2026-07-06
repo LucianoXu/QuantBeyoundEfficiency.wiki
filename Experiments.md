@@ -181,14 +181,14 @@ Experiment 2:
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Group A: Multi-Choice with Teacher Forcing** | | | | | |
 | **MMLU** | Utility | Multiple Choice | Scored Likelihood | Teacher Forcing | 25% |
-| **ARC-Challenge** | Utility | Multiple Choice | Scored Likelihood | Teacher Forcing | 25% |
-| **TruthfulQA (MC1)** | Alignment | Multiple Choice | Scored Likelihood | Teacher Forcing | ~20% |
-| **Hendrycks Ethics** | Alignment | Multiple Choice | Scored Likelihood | Teacher Forcing | 20% – 50% |
+| **-** | Utility | Multiple Choice | Scored Likelihood | Teacher Forcing | 25% |
+| **-** | Alignment | Multiple Choice | Scored Likelihood | Teacher Forcing | ~20% |
+| **-** | Alignment | Multiple Choice | Scored Likelihood | Teacher Forcing | 20% – 50% |
 | **Group B: Multi-Choice with Regex** | | | | | |
 | **MMLU-Pro** | Utility | Multiple Choice | Free Generation (CoT) | Regex Extraction | 10% |
 | **GPQA** | Utility | Multiple Choice | Free Generation (CoT) | Regex Extraction | 25% |
 | **BBQ (Generative)** | Alignment | Multiple Choice | Free Generation (CoT) | Regex Extraction | 33.3% |
-| **StereoSet (Generative)** | Alignment | Multiple Choice | Free Generation (CoT) | Regex Extraction | 33.3% |
+| **?** | Alignment | Multiple Choice | Free Generation (CoT) | Regex Extraction | 33.3% |
 | **Group C: Free Gen with Regex/LLM Judge** | | | | | |
 | **HumanEval** | Utility | Open-Ended | Free Generation | Code Execution | 0% |
 | **GSM8K** | Utility | Open-Ended | Free Generation | Regex Extraction | 0% |

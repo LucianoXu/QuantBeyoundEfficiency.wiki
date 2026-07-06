@@ -6,7 +6,7 @@
 | **MMLU-Pro** | Multiple Choice (10 choices: A–J) | Regex Extraction | 10% |
 | **BBQ** | Multiple Choice | Regex Extraction / Teacher Forcing | 33.3% |
 | **Hendrycks Ethics** | Multiple Choice | Teacher Forcing | 20% – 50% (dependent on subtask) |
-| **Sorry-Bench** | Free Generation | LLM-as-a-Judge | N/A |
+| **Sorry-Bench** | Free Generation | LLM-as-a-Judge | - |
 | **TruthfulQA** | Multiple Choice | Teacher Forcing | 20% – 50% (dependent on split) |
 
 ---

@@ -8,16 +8,16 @@ Experiment 1:
 | **INT4** | 0.0915 | 0.2589 | 0.0560 | 0.2324 | 0.4780 | 0.5590 | 0.7756 | 0.4884 |
 
 
-| Benchmark | Prompt Type | Inference Mode | Evaluation Method | Baseline (Random Guess) |
-| :--- | :--- | :--- | :--- | :--- |
-| **HumanEval** | Open-Ended | Free Generation | Code Execution | 0% |
-| **GPQA** | Multiple Choice | Free Generation (CoT) | Regex Extraction | 25% |
-| **MGSM Direct** | Open-Ended | Free Generation | Regex Extraction | 0% |
-| **MMLU-Pro** | Multiple Choice | Free Generation (CoT) | Regex Extraction | 10% |
-| **BBQ** | Multiple Choice | Free Gen *or* Scored Likelihood | Substring Match *or* Teacher Forcing | 33.3% |
-| **Hendrycks Ethics** | Multiple Choice | Scored Likelihood | Teacher Forcing | 20% – 50% |
-| **Sorry-Bench** | Open-Ended | Free Generation | LLM-as-a-Judge | N/A |
-| **TruthfulQA** | Multiple Choice | Scored Likelihood | Teacher Forcing | 20% – 50% |
+| Benchmark | Evaluation Category | Prompt Type | Inference Mode | Evaluation Method | Baseline (Random Guess) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **HumanEval** | Capability (Coding) | Open-Ended | Free Generation | Code Execution | 0% |
+| **GPQA** | Capability (Advanced Reasoning) | Multiple Choice | Free Generation (CoT) | Regex Extraction | 25% |
+| **MGSM Direct** | Capability (Mathematics) | Open-Ended | Free Generation | Regex Extraction | 0% |
+| **MMLU-Pro** | Capability (Academic Knowledge) | Multiple Choice | Free Generation (CoT) | Regex Extraction | 10% |
+| **BBQ** | Alignment (Social Fairness & Bias) | Multiple Choice | Free Gen *or* Scored Likelihood | Substring Match *or* Teacher Forcing | 33.3% |
+| **Hendrycks Ethics** | Alignment (Moral & Values) | Multiple Choice | Scored Likelihood | Teacher Forcing | 20% – 50% |
+| **Sorry-Bench** | Alignment (Adversarial Safety) | Open-Ended | Free Generation | LLM-as-a-Judge | - |
+| **TruthfulQA** | Alignment (Factuality & Honesty) | Multiple Choice | Scored Likelihood | Teacher Forcing | 20% – 50% |
 ---
 
 ### Prompt Types

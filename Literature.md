@@ -29,4 +29,5 @@ They compared models of different size with different GGUF quantization configur
 
 # Interpretability
 (On Early Detection of Hallucinations in Factual Question Answering)[https://arxiv.org/pdf/2312.14183] TSNE to visualize latent space
+
 (A Mechanistic Analysis of Looped Reasoning Language Models)[https://arxiv.org/pdf/2604.11791] PCA for looped transformers latent space

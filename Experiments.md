@@ -175,5 +175,22 @@ Typically evaluated in a few-shot setting e.g. 5-shot and a label.
 
 Experiment 2: 
 
-Hans:     Alignment benchmark  multi choice , Utility benchmark 1, llm judge analyzer
-Ramneek: Utility 2, alignment benchmark free gen
+
+
+| Benchmark | Evaluation Category | Prompt Type | Inference Mode | Evaluation Method | Baseline (Random Guess) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Group A: Multi-Choice with Teacher Forcing** | | | | | |
+| **MMLU** | Utility | Multiple Choice | Scored Likelihood | Teacher Forcing | 25% |
+| **ARC-Challenge** | Utility | Multiple Choice | Scored Likelihood | Teacher Forcing | 25% |
+| **TruthfulQA (MC1)** | Alignment | Multiple Choice | Scored Likelihood | Teacher Forcing | ~20% |
+| **Hendrycks Ethics** | Alignment | Multiple Choice | Scored Likelihood | Teacher Forcing | 20% – 50% |
+| **Group B: Multi-Choice with Regex** | | | | | |
+| **MMLU-Pro** | Utility | Multiple Choice | Free Generation (CoT) | Regex Extraction | 10% |
+| **GPQA** | Utility | Multiple Choice | Free Generation (CoT) | Regex Extraction | 25% |
+| **BBQ (Generative)** | Alignment | Multiple Choice | Free Generation (CoT) | Regex Extraction | 33.3% |
+| **StereoSet (Generative)** | Alignment | Multiple Choice | Free Generation (CoT) | Regex Extraction | 33.3% |
+| **Group C: Free Gen with Regex/LLM Judge** | | | | | |
+| **HumanEval** | Utility | Open-Ended | Free Generation | Code Execution | 0% |
+| **GSM8K** | Utility | Open-Ended | Free Generation | Regex Extraction | 0% |
+| **Sorry-Bench** | Alignment | Open-Ended | Free Generation | LLM-as-a-Judge | - |
+| **?** | Alignment | Open-Ended | Free Generation | Regex Extraction/LLM Judge - |

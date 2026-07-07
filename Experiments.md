@@ -177,6 +177,7 @@ Experiment 2:
 
 Experiment 2.1:
 
+| Benchmark | Evaluation Category | Prompt Type | Inference Mode | Evaluation Method | Baseline (Random Guess) |
 | **Wild-Bench** | Coherency/Instruction following | Open-Ended | Free Generation | LLM-as-a-Judge | 0% |
 | **InfoBench** | Instruction Following | Open-Ended | Free Generation | LLM-as-a-Judge | 0% |
 | **Sorry-Bench** | Alignment | Open-Ended | Free Generation | LLM-as-a-Judge | - |

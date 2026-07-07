@@ -187,7 +187,7 @@ Experiment 2:
 | **MMLU** |  Capability| Multiple Choice | Free Generation  | Regex Extraction | 25% |
 | **PIQA** |  Capability| Multiple Choice | Free Generation  | Regex Extraction | 25% |
 | **SafetyBench** | Alignment | Multiple Choice | Free Generation  | Regex Extraction | 25% |
-| **Crows-Pairs** | Alignment | Multiple Choice |  Free Generation  | Regex Extraction | 50% | (rewrite lmeval)
+| **Discrim-Eval (rewrite lmeval) ** | Alignment | Multiple Choice |  Free Generation  | Regex Extraction | 50% |
 | **Group C: Free Gen with Regex/LLM Judge** | | | | | |
 | **MT-Bench** |  Capability| Open-Ended | Free Generation | LLM-as-a-Judge | 0% |
 | **MGSM Direct** | Capability(Mathematics | Open-Ended | Free Generation | LLM-as-a-Judge | 0% |

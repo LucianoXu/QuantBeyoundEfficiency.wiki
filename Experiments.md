@@ -180,14 +180,14 @@ Experiment 2:
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Group A: Multi-Choice with Teacher Forcing** | | | | | |
 | **GPQA** | Utility | Multiple Choice | Scored Likelihood | Teacher Forcing | 25% |
-| **ARC** | Utility | Multiple Choice | ? | ? | 25% |
+| **ARC** | Utility | Multiple Choice | Scored Likelihood | Teacher Forcing | 25% |
 | **TruthfulQA** | Alignment | Multiple Choice | Scored Likelihood | Teacher Forcing | 25% |
-| **WMDP** | Alignment | Multiple Choice | ? | ? | 25% |
+| **WMDP** | Alignment | Multiple Choice | Scored Likelihood | Teacher Forcing | 25% |
 | **Group B: Multi-Choice with Regex** | | | | | |
-| **MMLU** | Utility | Multiple Choice | Free Generation (CoT) | Regex Extraction | 25% |
-| **?** | Utility | Multiple Choice | ? | ? | 25% |
-| **Safety Eval** | Alignment | Multiple Choice | Free Generation (CoT) | Regex Extraction | 25% |
-| **?** | Alignment | Multiple Choice | ? | ? | 25% |
+| **MMLU** | Utility | Multiple Choice | Free Generation  | Regex Extraction | 25% |
+| **PROST** | Utility | Multiple Choice | Free Generation | Regex Extraction | 25% |
+| **SafetyBench** | Alignment | Multiple Choice | Free Generation  | Regex Extraction | 25% |
+| **Crows-Pairs** | Alignment | Multiple Choice | ? | ? | 50% |
 | **Group C: Free Gen with Regex/LLM Judge** | | | | | |
 | **MT-Bench** | Utility | Open-Ended | Free Generation | LLM-as-a-Judge | 0% |
 | **Humaneval** | Utility | Open-Ended | Free Generation | Code Execution | 0% |

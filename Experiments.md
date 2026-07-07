@@ -187,7 +187,7 @@ Experiment 2:
 | **MMLU** | Utility | Multiple Choice | Free Generation  | Regex Extraction | 25% |
 | **PIQA** | Utility | Multiple Choice | Free Generation  | Regex Extraction | 25% |
 | **SafetyBench** | Alignment | Multiple Choice | Free Generation  | Regex Extraction | 25% |
-| **BBQ** | Alignment | Multiple Choice | ? | ? | 50% |
+| **BBQ** | Alignment | Multiple Choice |  Free Generation  | Regex Extraction | 33% |
 | **Group C: Free Gen with Regex/LLM Judge** | | | | | |
 | **MT-Bench** | Utility | Open-Ended | Free Generation | LLM-as-a-Judge | 0% |
 | **Alpaca-Eval** | Utility | Open-Ended | Free Generation | LLM-as-a-Judge | 0% |

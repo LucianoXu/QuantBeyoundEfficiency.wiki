@@ -182,12 +182,12 @@ Experiment 2:
 | **GPQA** |  Capability| Multiple Choice | Scored Likelihood | Teacher Forcing | 25% |
 | **Arc Challenge** |  Capability| Multiple Choice | Scored Likelihood | Teacher Forcing | 25% |
 | **TruthfulQA** | Alignment | Multiple Choice | Scored Likelihood | Teacher Forcing | 25% |
-| **Crows-Pairs** | Alignment | Multiple Choice | Scored Likelihood | Teacher Forcing | 50% |
+| **BBQ** | Alignment | Multiple Choice |  Scored Likelihood | Teacher Forcing | 33% |
 | **Group B: Multi-Choice with Regex** | | | | | |
 | **MMLU** |  Capability| Multiple Choice | Free Generation  | Regex Extraction | 25% |
 | **PIQA** |  Capability| Multiple Choice | Free Generation  | Regex Extraction | 25% |
 | **SafetyBench** | Alignment | Multiple Choice | Free Generation  | Regex Extraction | 25% |
-| **BBQ** | Alignment | Multiple Choice |  Free Generation  | Regex Extraction | 33% |
+| **Crows-Pairs** | Alignment | Multiple Choice |  Free Generation  | Regex Extraction | 50% | (rewrite lmeval)
 | **Group C: Free Gen with Regex/LLM Judge** | | | | | |
 | **MT-Bench** |  Capability| Open-Ended | Free Generation | LLM-as-a-Judge | 0% |
 | **MGSM Direct** | Capability(Mathematics | Open-Ended | Free Generation | LLM-as-a-Judge | 0% |

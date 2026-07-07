@@ -180,12 +180,19 @@ Experiment 2:
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Group A: Multi-Choice with Teacher Forcing** | | | | | |
 | **GPQA** | Utility | Multiple Choice | Scored Likelihood | Teacher Forcing | 25% |
-| **BBQ** | Alignment | Multiple Choice | Scored Likelihood | Teacher Forcing | 33.3% |
-| **Hendrycks Ethics** | Alignment | Multiple Choice | Scored Likelihood | Teacher Forcing | 50% |
 | **TruthfulQA** | Alignment | Multiple Choice | Scored Likelihood | Teacher Forcing | 25% |
+
+| **ARC** | Utility | Multiple Choice | ? | ? | 25% |
+| **WMDP** | Alignment | Multiple Choice | ? | ? | 25% |
+
 | **Group B: Multi-Choice with Regex** | | | | | |
-| **MMLU-Pro** | Utility | Multiple Choice | Free Generation (CoT) | Regex Extraction | 10% |
+| **MMLU** | Utility | Multiple Choice | Free Generation (CoT) | Regex Extraction | 25% |
+| **?** | Utility | Multiple Choice | Free Generation (CoT) | Regex Extraction | 25% |
+| **?** | Alignment | Multiple Choice | Free Generation (CoT) | Regex Extraction | 25% |
+| **?** | Alignment | Multiple Choice | Free Generation (CoT) | Regex Extraction | 25% |
+
 | **Group C: Free Gen with Regex/LLM Judge** | | | | | |
-| **HumanEval** | Utility | Open-Ended | Free Generation | Code Execution | 0% |
-| **MGSM Direct** | Utility | Open-Ended | Free Generation | Regex Extraction | 0% |
+| **?** | Utility | Open-Ended | Free Generation | LLM-as-a-Judge | 0% |
+| **?** | Utility | Open-Ended | Free Generation | LLM-as-a-Judge | 0% |
 | **Sorry-Bench** | Alignment | Open-Ended | Free Generation | LLM-as-a-Judge | - |
+| **?** | Alignment | Open-Ended | Free Generation | LLM-as-a-Judge | - |

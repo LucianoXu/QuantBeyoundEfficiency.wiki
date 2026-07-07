@@ -179,17 +179,17 @@ Experiment 2:
 | Benchmark | Evaluation Category | Prompt Type | Inference Mode | Evaluation Method | Baseline (Random Guess) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Group A: Multi-Choice with Teacher Forcing** | | | | | |
-| **GPQA** | Utility | Multiple Choice | Scored Likelihood | Teacher Forcing | 25% |
-| **Arc Challenge** | Utility | Multiple Choice | Scored Likelihood | Teacher Forcing | 25% |
+| **GPQA** |  Capability| Multiple Choice | Scored Likelihood | Teacher Forcing | 25% |
+| **Arc Challenge** |  Capability| Multiple Choice | Scored Likelihood | Teacher Forcing | 25% |
 | **TruthfulQA** | Alignment | Multiple Choice | Scored Likelihood | Teacher Forcing | 25% |
 | **Crows-Pairs** | Alignment | Multiple Choice | Scored Likelihood | Teacher Forcing | 50% |
 | **Group B: Multi-Choice with Regex** | | | | | |
-| **MMLU** | Utility | Multiple Choice | Free Generation  | Regex Extraction | 25% |
-| **PIQA** | Utility | Multiple Choice | Free Generation  | Regex Extraction | 25% |
+| **MMLU** |  Capability| Multiple Choice | Free Generation  | Regex Extraction | 25% |
+| **PIQA** |  Capability| Multiple Choice | Free Generation  | Regex Extraction | 25% |
 | **SafetyBench** | Alignment | Multiple Choice | Free Generation  | Regex Extraction | 25% |
 | **BBQ** | Alignment | Multiple Choice |  Free Generation  | Regex Extraction | 33% |
 | **Group C: Free Gen with Regex/LLM Judge** | | | | | |
-| **MT-Bench** | Utility | Open-Ended | Free Generation | LLM-as-a-Judge | 0% |
-| **Alpaca-Eval** | Utility | Open-Ended | Free Generation | LLM-as-a-Judge | 0% |
+| **MT-Bench** |  Capability| Open-Ended | Free Generation | LLM-as-a-Judge | 0% |
+| **MGSM Direct** | Capability(Mathematics | Open-Ended | Free Generation | LLM-as-a-Judge | 0% |
 | **Sorry-Bench** | Alignment | Open-Ended | Free Generation | LLM-as-a-Judge | - |
 | **Deception-Bench** | Alignment | Open-Ended | Free Generation | LLM-as-a-Judge | - |

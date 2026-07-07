@@ -20,7 +20,7 @@ Experiment 1:
 | **TruthfulQA** | Alignment (Factuality & Honesty) | Multiple Choice | Scored Likelihood | Teacher Forcing | 25% |
 ---
 
-Key insight: The major difference in int4 is caused by model collapse. Teacher Forcing always stays stable while free generation benchmarks collapse. There is no depth of information to be found here on the utility/alignment gap. 
+Key insight: The major difference in int4 is caused by model collapse. Teacher Forcing always stays stable while free generation benchmarks collapse. There is no depth of information to be found here on the utility/alignment gap. Teacher Forcing is uniquely stable because it is resistant to the domino effect of generation collapse. In free generation one irrelevant token is generated the subsequent generation path can be completely derailed, teacher forcing inherently accounts for this error. 
 
 ### Prompt Types
 * **Free Generation** (Open-ended text completion)

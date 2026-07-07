@@ -54,5 +54,8 @@ Why would alignment be more brittle than utility?
 There is a lack of objective verification, human values are inherently fuzzy, subjective. 
 These things require humans or an llm judge to evaluate, and can be rarely verified with determinstic algorithms (lack of objective verification).
 
+Why do other benchmarks also crash? 
+
+Maybe the gap isnt purely alignment vs utility but the training technique itself is a factor. 
 
 

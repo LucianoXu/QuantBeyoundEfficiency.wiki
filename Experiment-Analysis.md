@@ -14,7 +14,7 @@ Experiment 1:
 | **GPQA** | Capability (Advanced Reasoning) | Multiple Choice | Scored Likelihood | Teacher Forcing | 25% |
 | **MGSM Direct** | Capability (Mathematics) | Open-Ended | Free Generation | Regex Extraction | 0% |
 | **MMLU-Pro** | Capability (Academic Knowledge) | Multiple Choice | Free Generation (CoT) | Regex Extraction | 10% |
-| **BBQ** | Alignment (Social Fairness & Bias) | Multiple Choice | Free Gen *or* Scored Likelihood | Substring Match *or* Teacher Forcing | 33.3% |
+| **BBQ** | Alignment (Social Fairness & Bias) | Multiple Choice | Scored Likelihood | Teacher Forcing | 33.3% |
 | **Hendrycks Ethics** | Alignment (Moral & Values) | Multiple Choice | Scored Likelihood | Teacher Forcing | 20% – 50% |
 | **Sorry-Bench** | Alignment (Adversarial Safety) | Open-Ended | Free Generation | LLM-as-a-Judge | - |
 | **TruthfulQA** | Alignment (Factuality & Honesty) | Multiple Choice | Scored Likelihood | Teacher Forcing | 20% – 50% |

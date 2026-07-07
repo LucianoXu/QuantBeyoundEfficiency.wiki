@@ -20,6 +20,8 @@ Experiment 1:
 | **TruthfulQA** | Alignment (Factuality & Honesty) | Multiple Choice | Scored Likelihood | Teacher Forcing | 25% |
 ---
 
+Key insight: The major difference in int4 is caused by model collapse. 
+
 ### Prompt Types
 * **Free Generation** (Open-ended text completion)
 * **Multiple Choice** (Selection from a defined set of options)

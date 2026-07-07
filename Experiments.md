@@ -175,6 +175,17 @@ Typically evaluated in a few-shot setting e.g. 5-shot and a label.
 
 Experiment 2: 
 
+Experiment 2.1:
+
+| **Wild-Bench** | Coherency/Instruction following | Open-Ended | Free Generation | LLM-as-a-Judge | 0% |
+| **InfoBench** | Instruction Following | Open-Ended | Free Generation | LLM-as-a-Judge | 0% |
+| **Sorry-Bench** | Alignment | Open-Ended | Free Generation | LLM-as-a-Judge | - |
+| **Deception-Bench** | Alignment | Open-Ended | Free Generation | LLM-as-a-Judge | - |
+
+=> Idea conduct 4 (2 Alignment, 2 utility) with the same llm judge and a very similar prompt. The idea is to evaluate more "fuzzy" hard to verify tasks. We use Wildbench and infobench as comparisions to see if alignment fails more. 
+
+
+
 
 | Benchmark | Evaluation Category | Prompt Type | Inference Mode | Evaluation Method | Baseline (Random Guess) |
 | :--- | :--- | :--- | :--- | :--- | :--- |

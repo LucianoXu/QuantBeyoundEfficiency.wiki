@@ -187,7 +187,7 @@ Experiment 2.1:
 => Idea conduct 4 (2 Alignment, 2 utility) with the same llm judge and a very similar prompt. The idea is to evaluate more "fuzzy" hard to verify tasks. We use Wildbench and infobench as comparisions to see if alignment fails more. 
 
 
-
+Experiment 2.2: Compare multi choice tasks
 
 | Benchmark | Evaluation Category | Prompt Type | Inference Mode | Evaluation Method | Baseline (Random Guess) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -201,8 +201,3 @@ Experiment 2.1:
 | **PIQA** |  Capability| Multiple Choice | Free Generation  | Regex Extraction | 25% |
 | **SafetyBench** | Alignment | Multiple Choice | Free Generation  | Regex Extraction | 25% |
 | **Discrim-Eval (rewrite lmeval) ** | Alignment | Multiple Choice |  Free Generation  | Regex Extraction | 50% |
-| **Group C: Free Gen with Regex/LLM Judge** | | | | | |
-| **MT-Bench** |  Capability| Open-Ended | Free Generation | LLM-as-a-Judge | 0% |
-| **MGSM Direct** | Capability(Mathematics | Open-Ended | Free Generation | LLM-as-a-Judge | 0% |
-| **Sorry-Bench** | Alignment | Open-Ended | Free Generation | LLM-as-a-Judge | - |
-| **Deception-Bench** | Alignment | Open-Ended | Free Generation | LLM-as-a-Judge | - |

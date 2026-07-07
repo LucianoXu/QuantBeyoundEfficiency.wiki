@@ -20,7 +20,7 @@ Experiment 1:
 | **TruthfulQA** | Alignment (Factuality & Honesty) | Multiple Choice | Scored Likelihood | Teacher Forcing | 25% |
 ---
 
-Key insight: The major difference in int4 is caused by model collapse. 
+Key insight: The major difference in int4 is caused by model collapse. Teacher Forcing always stays stable while free generation benchmarks collapse. There is no depth of information to be found here on the utility/alignment gap. 
 
 ### Prompt Types
 * **Free Generation** (Open-ended text completion)

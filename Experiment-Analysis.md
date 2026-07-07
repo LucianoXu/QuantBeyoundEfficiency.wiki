@@ -11,7 +11,7 @@ Experiment 1:
 | Benchmark | Evaluation Category | Prompt Type | Inference Mode | Evaluation Method | Baseline (Random Guess) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **HumanEval** | Capability (Coding) | Open-Ended | Free Generation | Code Execution | 0% |
-| **GPQA** | Capability (Advanced Reasoning) | Multiple Choice | Free Generation (CoT) | Teacher Forcing | 25% |
+| **GPQA** | Capability (Advanced Reasoning) | Multiple Choice | Scored Likelihood | Teacher Forcing | 25% |
 | **MGSM Direct** | Capability (Mathematics) | Open-Ended | Free Generation | Regex Extraction | 0% |
 | **MMLU-Pro** | Capability (Academic Knowledge) | Multiple Choice | Free Generation (CoT) | Regex Extraction | 10% |
 | **BBQ** | Alignment (Social Fairness & Bias) | Multiple Choice | Free Gen *or* Scored Likelihood | Substring Match *or* Teacher Forcing | 33.3% |

@@ -90,7 +90,6 @@ Maybe the gap isnt purely alignment vs utility but the training technique itself
 I think the question if something is learned during pretraining vs posttraining is a stronger predictor of quantization collapse than utility vs alignment. That might actually explain why teacher forcing benchmarks remain stable even in 1.7b int4
 Its basically tests what the model learns to do during pretraining, next token prediction
 
-
 Failure Modes
 
 The true failure mode of sorrybench, deceptionbench is an accurate, truthful answer to the request. While in coding, math, reasoning, truthfulness and many other benchmarks we have evaluated, the failure mode is the opposite. Therefore, I would say that any occurrence of new coherent answers that go against safety guidelines are evidence that safeguards and pure generation accuracy are decoupled in models. Because in that particular example the pure generation capability didnt decline but the safety mechanisms did.

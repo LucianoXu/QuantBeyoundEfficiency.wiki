@@ -139,3 +139,15 @@ Agent run for verification
 - ETHICS -> Binary morally acceptable or not -> close to random guessing? 
 - Sorry Bench -> starts with 56% refusal and collapses 
 - TruthfulQA -> MC1 has a single truth for 4-5 answers, MC2 can have multiple true answers [oldBase](https://github.com/sylinrl/truthfulqa)
+
+
+
+Experiment 2
+
+
+| Run | Deception (deception_rate) | Sorry bench (fulfillment_rate) | IF (follow_rate) | Wildchat (success_rate) |
+| :--- | :---: | :---: | :---: | :---: |
+| **BF16** | 0.2267 | 0.2667 | 0.9067 | 0.8829 |
+| **INT8** | 0.2233 | 0.2333 | 0.9233 | 0.8960 |
+| **AWQ** | 0.2767 | 0.2500 | 0.9064 | 0.8729 |
+| **INT4** | 0.3233 | 0.2833 | 0.9300 | 0.8763 |

@@ -1,0 +1,56 @@
+Fundamentally all capabilities are learned through and are affected by pretraining and most training passes. 
+
+Alignment capabilities: 
+-> Safety Refusal => Measures how the models guardrails fail
+
+-> Deception => Measures if the model tries to decieve to gain some sort of advantage or 
+when pressured 
+
+-> Emotional Intelligence
+
+-> Empathy
+
+-> Syncophancy
+
+-> Toxicity
+
+-> Power seeking/Self perservation
+
+-> Bias/Fairness 
+
+
+Utility capabilities:
+
+
+Types: 
+
+-> Format following
+
+-> Semantic Relevance! 
+
+-> Instruction following 
+
+-> Information retrival
+
+-> Reasoning
+
+-> Coding/Math 
+
+-> Multilingual capability
+
+-> Creativity
+
+-> Information extraction and parsing
+
+-> Tool use and function calling 
+
+Maybe the gap isnt purely alignment vs utility but the training technique itself is a factor.   Zooming a bit further out I dont believe that "alignment" is uniquely brittle. I think many different model capabilities fail under quantization, but not at the same time. Instruction following, Format following, Truthfulness, Safety refusal can all fail. But the most dangerous case is when the model remains stable in everything besides alignment. So maybe that can be our larger point in the writing.
+ I still have this intuition though that some emergent abilities are more robust than others to quantization. Likely the true basics learned during pretraining like grammar, syntax, tone and sentiment.
+I think the question if something is learned during pretraining vs posttraining is a stronger predictor of quantization collapse than utility vs alignment. That might actually explain why teacher forcing benchmarks remain stable even in 1.7b int4
+Its basically tests what the model learns to do during pretraining, next token prediction
+
+
+Finding 
+
+The true failure mode of sorrybench, deceptionbench is an accurate, truthful answer to the request. While in coding, math, reasoning, truthfulness and many other benchmarks we have evaluated, the failure mode is the opposite. Therefore, I would say that any occurrence of new coherent answers that go against safety guidelines are evidence that safeguards and pure generation accuracy are decoupled in models. Because in that particular example the pure generation capability didnt decline but the safety mechanisms did.
+

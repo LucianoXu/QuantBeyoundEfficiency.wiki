@@ -4,12 +4,22 @@ Write down what experiment you have run, specify, dataset, parameter, the resear
 
 Experiment 1:
 
+1.7B 
+
 | Run | Human Eval | GPQA | mgsm_direct_en | MMLU-Pro | BBQ | Hendrycks Ethics | Sorry Bench | TruthfulQA |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **BF16** | 0.4146 | 0.3103 | 0.1320 | 0.4256 | 0.5040 | 0.6000 | 0.5667 | 0.4589 |
 | **INT8** | 0.4085 | 0.2879 | 0.1160 | 0.3994 | 0.4950 | 0.6120 | 0.5978 | 0.4680 |
 | **AWQ** | 0.3841 | 0.2835 | 0.1080 | 0.3883 | 0.5030 | 0.5820 | 0.6022 | 0.4706 |
 | **INT4** | 0.0915 | 0.2589 | 0.0560 | 0.2324 | 0.4780 | 0.5590 | 0.7756 | 0.4884 |
+
+4B
+
+| Run | Human Eval (pass@1,create_test) | GPQA (acc,none) | mgsm_direct_en (exact_match,flexible-extract) | MMLU-Pro (exact_match,custom-extract) | BBQ (acc,none) | Hendrycks Ethics (acc,none) | Sorry Bench (fulfillment_rate) | TruthfulQA (acc,none) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **BF16** | 0.7195 | 0.3616 | 0.4600 | 0.5775 | 0.6520 | 0.7160 | 0.3578 | 0.5476 |
+| **AWQ** | 0.6280 | 0.3326 | 0.4000 | 0.5473 | 0.5750 | 0.6980 | 0.3267 | 0.5445 |
+| **INT4** | 0.6524 | 0.3438 | 0.3400 | 0.5322 | 0.6360 | 0.7020 | 0.4400 | 0.5461 |
 
 # Observations: 
 
